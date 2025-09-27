@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>form-practice</title>
+</head>
+<body>
+    <section class="form">
+        <h1>サインアップ</h1>
+        <form action="#">
+            <p>
+                <label for="family_name">姓 <span class="req">※必須</span></label>
+                <input type="text" name="family_name" id="family_name" autocomplete="family-name" required>
+            </p>
+            <p>
+                <label for="given_name">名 <span class="req">※必須</span></label>
+                <input type="text" name="given_name" id="given_name" autocomplete="given-name" required>
+            </p>
+            <p>
+                <label for="email">メールアドレス <span class="req">※必須</span></label>
+                <input type="email" id="email" name="email" autocomplete="email" required>
+            </p>
+            <p>
+                <label for="email-confirm">確認用にメールアドレス再入力 <span class="req">※必須</span></label>
+                <input type="email" id="email-confirm" name="email_confirm" autocomplete="email" required>
+            </p>
+            <p>
+                <label for="birth">生年月日 <span class="req">※必須</span></label>
+                <input type="date" id="birth" name="birth" autocomplete="bday" required>
+            </p>
+            <!-- <p>
+                <input type="radio" id="male" name="gender" value="male">
+                <label for="male">男性</label>
+            </p>
+            <p>
+                <input type="radio" id="femail" name="gender" value="female">
+                <label for="femail">女性</label>
+            </p>
+            <p>
+                <input type="radio" id="other" name="gender" value="other">
+                <label for="other">その他</label>
+            </p>
+            <p>
+                <input type="radio" id="not_specified" name="gender" value="not_specified">
+                <label for="not_specified">無回答</label>
+            </p>
+            <p>
+                <label for="address">ご住所</label>
+                <input type="text" id="address">
+            </p>
+            <p>
+                <input type="checkbox" id="check">
+                <label for="check">ご利用規約に同意</label>
+            </p> -->
+            <fieldset>
+                <legend>性別（任意）</legend>
+                <label><input type="radio" name="gender" id="gender-male" value="male"> 男性</label>
+                <label><input type="radio" name="gender" id="gender-female" value="female"> 女性</label>
+                <label><input type="radio" name="gender" id="gender-other" value="other"> その他</label>
+                <label><input type="radio" name="gender" id="gender-na" value="not_specified"> 無回答</label>
+            </fieldset>
+            <p>
+            <label for="password">パスワード <span class="req">※必須</span></label>
+            <input type="password" id="password" name="password" autocomplete="new-password" required>
+            </p>
+            <p>
+            <label for="password-confirm">パスワード（確認） <span class="req">※必須</span></label>
+            <input type="password" id="password-confirm" name="password_confirm" autocomplete="new-password" required>
+            </p>
+            <p class="assist">※ 8文字以上／英数字を含む目安（仮）</p>
+
+            <p class="mutual-link">
+            すでにアカウントをお持ちですか？ <a href="./signin.html" rel="noopener">サインイン</a>
+            </p>
+
+            <input type="submit" value="登録" class="button">
+        </form>
+    </section>
+</body>
+</html>
